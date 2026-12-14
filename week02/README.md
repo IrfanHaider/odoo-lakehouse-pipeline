@@ -14,7 +14,7 @@ Demonstrates why Parquet is preferred over CSV for data engineering workloads.
 
 | Exercise | What it shows |
 |---|---|
-| Ex 1 | File size: Parquet ~372 KB vs CSV ~7 677 KB (20× smaller) |
+| Ex 1 | File size: Parquet ~44 KB vs CSV ~7102 KB (20× smaller) |
 | Ex 2 | Read speed: Parquet is faster than CSV |
 | Ex 3 | dtypes: Parquet preserves `datetime64`; CSV returns plain strings without `parse_dates` |
 | Ex 4 | Column pruning: `read_parquet(columns=[...])` reads only the requested columns |
