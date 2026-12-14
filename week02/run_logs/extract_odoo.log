@@ -1,0 +1,56 @@
+2026-12-14 13:22:06  INFO      Run started at 2026-12-14T08:22:06.111016+00:00
+2026-12-14 13:22:06  INFO      Extracting res_partner since 2026-09-01T09:00:00
+2026-12-14 13:22:06  INFO      Extracting product_product since 2026-09-01T09:00:00
+2026-12-14 13:22:06  INFO      Extracting sale_order since 2026-12-09T10:05:00
+2026-12-14 13:22:06  INFO      Extracting sale_order_line since 2026-12-09T10:05:00
+2026-12-14 13:22:06  INFO      Run complete.
+2026-12-14 13:22:25  INFO      Run started at 2026-12-14T08:22:25.354085+00:00
+2026-12-14 13:22:25  INFO      Extracting res_partner since 2026-09-01T09:00:00
+2026-12-14 13:22:25  INFO        -> 0 rows, skipping file write
+2026-12-14 13:22:25  INFO      Extracting product_product since 2026-09-01T09:00:00
+2026-12-14 13:22:25  INFO        -> 0 rows, skipping file write
+2026-12-14 13:22:25  INFO      Extracting sale_order since 2026-12-09T10:05:00
+2026-12-14 13:22:25  INFO        -> 0 rows, skipping file write
+2026-12-14 13:22:25  INFO      Extracting sale_order_line since 2026-12-09T10:05:00
+2026-12-14 13:22:25  INFO        -> 0 rows, skipping file write
+2026-12-14 13:22:25  INFO      Run complete.
+2026-12-14 13:38:35  INFO      Run started at 2026-12-14T08:38:35.244990+00:00
+2026-12-14 13:38:35  INFO      Extracting res_partner since 1900-01-01
+2026-12-14 13:38:35  INFO        -> 8 rows  ->  D:\aws-de-journey\week02\lake\bronze\res_partner\extract_date=2026-12-14\res_partner_083835.parquet
+2026-12-14 13:38:35  INFO      Extracting product_product since 1900-01-01
+2026-12-14 13:38:35  INFO        -> 6 rows  ->  D:\aws-de-journey\week02\lake\bronze\product_product\extract_date=2026-12-14\product_product_083835.parquet
+2026-12-14 13:38:35  INFO      Extracting sale_order since 1900-01-01
+2026-12-14 13:38:35  INFO        -> 60 rows  ->  D:\aws-de-journey\week02\lake\bronze\sale_order\extract_date=2026-12-14\sale_order_083835.parquet
+2026-12-14 13:38:35  INFO      Extracting sale_order_line since 1900-01-01
+2026-12-14 13:38:35  INFO        -> 109 rows  ->  D:\aws-de-journey\week02\lake\bronze\sale_order_line\extract_date=2026-12-14\sale_order_line_083835.parquet
+2026-12-14 13:38:35  INFO      Run complete.
+2026-12-14 13:39:59  INFO      Run started at 2026-12-14T08:39:59.358372+00:00
+2026-12-14 13:39:59  INFO      Extracting res_partner since 2026-09-01T09:00:00
+2026-12-14 13:39:59  INFO        -> 1 rows  ->  D:\aws-de-journey\week02\lake\bronze\res_partner\extract_date=2026-12-14\res_partner_083959.parquet
+2026-12-14 13:39:59  INFO      Extracting product_product since 2026-09-01T09:00:00
+2026-12-14 13:39:59  INFO        -> 0 rows, skipping file write
+2026-12-14 13:39:59  INFO      Extracting sale_order since 2026-12-09T10:05:00
+2026-12-14 13:39:59  INFO        -> 3 rows  ->  D:\aws-de-journey\week02\lake\bronze\sale_order\extract_date=2026-12-14\sale_order_083959.parquet
+2026-12-14 13:39:59  INFO      Extracting sale_order_line since 2026-12-09T10:05:00
+2026-12-14 13:39:59  INFO        -> 1 rows  ->  D:\aws-de-journey\week02\lake\bronze\sale_order_line\extract_date=2026-12-14\sale_order_line_083959.parquet
+2026-12-14 13:39:59  INFO      Run complete.
+2026-12-14 13:40:59  INFO      Run started at 2026-12-14T08:40:59.376909+00:00
+2026-12-14 13:40:59  INFO      Run started at 2026-12-14T08:40:59.411543+00:00
+2026-12-14 13:40:59  INFO      Extracting res_partner since 2026-12-14T13:39:35.145051
+2026-12-14 13:40:59  INFO      Extracting res_partner since 2026-12-14T13:39:35.145051
+2026-12-14 13:40:59  INFO        -> 0 rows, skipping file write
+2026-12-14 13:40:59  INFO      Extracting product_product since 2026-09-01T09:00:00
+2026-12-14 13:40:59  INFO        -> 0 rows, skipping file write
+2026-12-14 13:40:59  INFO      Extracting sale_order since 2026-12-14T13:39:42.925252
+2026-12-14 13:40:59  INFO        -> 0 rows, skipping file write
+2026-12-14 13:40:59  INFO      Extracting sale_order_line since 2026-12-14T13:39:42.925252
+2026-12-14 13:40:59  INFO        -> 0 rows, skipping file write
+2026-12-14 13:40:59  INFO      Run complete.
+2026-12-14 13:40:59  INFO        -> 0 rows, skipping file write
+2026-12-14 13:40:59  INFO      Extracting product_product since 2026-09-01T09:00:00
+2026-12-14 13:40:59  INFO        -> 0 rows, skipping file write
+2026-12-14 13:40:59  INFO      Extracting sale_order since 2026-12-14T13:39:42.925252
+2026-12-14 13:40:59  INFO        -> 0 rows, skipping file write
+2026-12-14 13:40:59  INFO      Extracting sale_order_line since 2026-12-14T13:39:42.925252
+2026-12-14 13:40:59  INFO        -> 0 rows, skipping file write
+2026-12-14 13:40:59  INFO      Run complete.

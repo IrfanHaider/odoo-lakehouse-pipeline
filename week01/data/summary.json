@@ -1,0 +1,10 @@
+{
+  "run_date": "2026-12-01",
+  "orders_loaded": 4,
+  "rejected": 1,
+  "customers": {
+    "Ali Glass House": 3240.0,
+    "City Builders": 4500.5,
+    "Noor Traders": 4800.0
+  }
+}

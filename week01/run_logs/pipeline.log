@@ -1,0 +1,300 @@
+2026-12-08 12:45:04 | [INFO] | Run started: read 9 rows from raw_orders_v2.csv
+2026-12-08 12:45:04 | [INFO] | accepted: order 101
+2026-12-08 12:45:04 | [INFO] | accepted: order 102
+2026-12-08 12:45:04 | [INFO] | accepted: order 103
+2026-12-08 12:45:04 | [INFO] | accepted: order 104
+2026-12-08 12:45:04 | [WARNING] | rejected: order 105 -> qty is missing
+2026-12-08 12:45:04 | [WARNING] | rejected: order 106 -> qty is not a whole number: 'two'
+2026-12-08 12:45:04 | [WARNING] | rejected: order 107 -> customer is missing
+2026-12-08 12:45:04 | [WARNING] | rejected: order 108 -> qty must be greater than 0, got -1
+2026-12-08 12:45:04 | [WARNING] | rejected: order 109 -> amount is not a number: 'abc'
+2026-12-08 12:45:04 | [INFO] | 4 accepted, 5 rejected (55.6%)
+2026-12-08 12:45:04 | [INFO] | Wrote clean_orders.csv and rejected_orders.csv
+2026-12-08 12:45:04 | [INFO] | Run finished
+2026-12-08 12:47:12 | [INFO] | Run started: read 9 rows from raw_orders_v2.csv
+2026-12-08 12:47:12 | [INFO] | accepted: order 101
+2026-12-08 12:47:12 | [INFO] | accepted: order 102
+2026-12-08 12:47:12 | [INFO] | accepted: order 103
+2026-12-08 12:47:12 | [INFO] | accepted: order 104
+2026-12-08 12:47:12 | [WARNING] | rejected: order 105 -> qty is missing
+2026-12-08 12:47:12 | [WARNING] | rejected: order 106 -> qty is not a whole number: 'two'
+2026-12-08 12:47:12 | [WARNING] | rejected: order 107 -> customer is missing
+2026-12-08 12:47:12 | [WARNING] | rejected: order 108 -> qty must be greater than 0, got -1
+2026-12-08 12:47:12 | [WARNING] | rejected: order 109 -> amount is not a number: 'abc'
+2026-12-08 12:47:12 | [INFO] | 4 accepted, 5 rejected (55.6%)
+2026-12-08 12:47:12 | [ERROR] | Reject rate 55.6% is above 50.0% limit, stopping
+2026-12-08 12:51:40 | [INFO] | Run started: read 9 rows from raw_orders_v2.csv
+2026-12-08 12:51:40 | [INFO] | accepted: order 101
+2026-12-08 12:51:40 | [INFO] | accepted: order 102
+2026-12-08 12:51:40 | [INFO] | accepted: order 103
+2026-12-08 12:51:40 | [INFO] | accepted: order 104
+2026-12-08 12:51:40 | [WARNING] | rejected: order 105 -> qty is missing
+2026-12-08 12:51:40 | [WARNING] | rejected: order 106 -> qty is not a whole number: 'two'
+2026-12-08 12:51:40 | [WARNING] | rejected: order 107 -> customer is missing
+2026-12-08 12:51:40 | [WARNING] | rejected: order 108 -> qty must be greater than 0, got -1
+2026-12-08 12:51:40 | [WARNING] | rejected: order 109 -> amount is not a number: 'abc'
+2026-12-08 12:51:40 | [INFO] | 4 accepted, 5 rejected (55.6%)
+2026-12-08 12:51:40 | [ERROR] | reject rate 55.6% is above the limit of 50.0% — no output files written
+2026-12-08 12:51:44 | [INFO] | Run started: read 9 rows from raw_orders_v2.csv
+2026-12-08 12:51:44 | [INFO] | accepted: order 101
+2026-12-08 12:51:44 | [INFO] | accepted: order 102
+2026-12-08 12:51:44 | [INFO] | accepted: order 103
+2026-12-08 12:51:44 | [INFO] | accepted: order 104
+2026-12-08 12:51:44 | [WARNING] | rejected: order 105 -> qty is missing
+2026-12-08 12:51:44 | [WARNING] | rejected: order 106 -> qty is not a whole number: 'two'
+2026-12-08 12:51:44 | [WARNING] | rejected: order 107 -> customer is missing
+2026-12-08 12:51:44 | [WARNING] | rejected: order 108 -> qty must be greater than 0, got -1
+2026-12-08 12:51:44 | [WARNING] | rejected: order 109 -> amount is not a number: 'abc'
+2026-12-08 12:51:44 | [INFO] | 4 accepted, 5 rejected (55.6%)
+2026-12-08 12:51:44 | [ERROR] | reject rate 55.6% is above the limit of 50.0% — no output files written
+2026-12-08 12:52:44 | [INFO] | Run started: read 9 rows from raw_orders_v2.csv
+2026-12-08 12:52:44 | [INFO] | accepted: order 101
+2026-12-08 12:52:44 | [INFO] | accepted: order 102
+2026-12-08 12:52:44 | [INFO] | accepted: order 103
+2026-12-08 12:52:44 | [INFO] | accepted: order 104
+2026-12-08 12:52:44 | [WARNING] | rejected: order 105 -> qty is missing
+2026-12-08 12:52:44 | [WARNING] | rejected: order 106 -> qty is not a whole number: 'two'
+2026-12-08 12:52:44 | [WARNING] | rejected: order 107 -> customer is missing
+2026-12-08 12:52:44 | [WARNING] | rejected: order 108 -> qty must be greater than 0, got -1
+2026-12-08 12:52:44 | [WARNING] | rejected: order 109 -> amount is not a number: 'abc'
+2026-12-08 12:52:44 | [INFO] | 4 accepted, 5 rejected (55.6%)
+2026-12-08 12:52:44 | [ERROR] | reject rate 55.6% is above the limit of 50.0% — no output files written
+2026-12-08 12:53:05 | [INFO] | Run started: read 9 rows from raw_orders_v2.csv
+2026-12-08 12:53:05 | [INFO] | accepted: order 101
+2026-12-08 12:53:05 | [INFO] | accepted: order 102
+2026-12-08 12:53:05 | [INFO] | accepted: order 103
+2026-12-08 12:53:05 | [INFO] | accepted: order 104
+2026-12-08 12:53:05 | [WARNING] | rejected: order 105 -> qty is missing
+2026-12-08 12:53:05 | [WARNING] | rejected: order 106 -> qty is not a whole number: 'two'
+2026-12-08 12:53:05 | [WARNING] | rejected: order 107 -> customer is missing
+2026-12-08 12:53:05 | [WARNING] | rejected: order 108 -> qty must be greater than 0, got -1
+2026-12-08 12:53:05 | [WARNING] | rejected: order 109 -> amount is not a number: 'abc'
+2026-12-08 12:53:05 | [INFO] | 4 accepted, 5 rejected (55.6%)
+2026-12-08 12:53:05 | [ERROR] | reject rate 55.6% is above the limit of 50.0% — no output files written
+2026-12-08 12:53:43 | [INFO] | Run started: read 9 rows from raw_orders_v2.csv
+2026-12-08 12:53:43 | [INFO] | accepted: order 101
+2026-12-08 12:53:43 | [INFO] | accepted: order 102
+2026-12-08 12:53:43 | [INFO] | accepted: order 103
+2026-12-08 12:53:43 | [INFO] | accepted: order 104
+2026-12-08 12:53:43 | [WARNING] | rejected: order 105 -> qty is missing
+2026-12-08 12:53:43 | [WARNING] | rejected: order 106 -> qty is not a whole number: 'two'
+2026-12-08 12:53:43 | [WARNING] | rejected: order 107 -> customer is missing
+2026-12-08 12:53:43 | [WARNING] | rejected: order 108 -> qty must be greater than 0, got -1
+2026-12-08 12:53:43 | [WARNING] | rejected: order 109 -> amount is not a number: 'abc'
+2026-12-08 12:53:43 | [INFO] | 4 accepted, 5 rejected (55.6%)
+2026-12-08 12:53:43 | [ERROR] | reject rate 55.6% is above the limit of 50.0% — no output files written
+2026-12-08 12:54:33 | [INFO] | Run started: read 9 rows from raw_orders_v2.csv
+2026-12-08 12:54:33 | [INFO] | accepted: order 101
+2026-12-08 12:54:33 | [INFO] | accepted: order 102
+2026-12-08 12:54:33 | [INFO] | accepted: order 103
+2026-12-08 12:54:33 | [INFO] | accepted: order 104
+2026-12-08 12:54:33 | [WARNING] | rejected: order 105 -> qty is missing
+2026-12-08 12:54:33 | [WARNING] | rejected: order 106 -> qty is not a whole number: 'two'
+2026-12-08 12:54:33 | [WARNING] | rejected: order 107 -> customer is missing
+2026-12-08 12:54:33 | [WARNING] | rejected: order 108 -> qty must be greater than 0, got -1
+2026-12-08 12:54:33 | [WARNING] | rejected: order 109 -> amount is not a number: 'abc'
+2026-12-08 12:54:33 | [INFO] | 4 accepted, 5 rejected (55.6%)
+2026-12-08 12:54:33 | [ERROR] | reject rate 55.6% is above the limit of 50.0% — no output files written
+2026-12-08 12:57:11 | [INFO] | Run started: read 9 rows from raw_orders_v2.csv
+2026-12-08 12:57:11 | [INFO] | accepted: order 101
+2026-12-08 12:57:11 | [INFO] | accepted: order 102
+2026-12-08 12:57:11 | [INFO] | accepted: order 103
+2026-12-08 12:57:11 | [INFO] | accepted: order 104
+2026-12-08 12:57:11 | [WARNING] | rejected: order 105 -> qty is missing
+2026-12-08 12:57:11 | [WARNING] | rejected: order 106 -> qty is not a whole number: 'two'
+2026-12-08 12:57:11 | [WARNING] | rejected: order 107 -> customer is missing
+2026-12-08 12:57:11 | [WARNING] | rejected: order 108 -> qty must be greater than 0, got -1
+2026-12-08 12:57:11 | [WARNING] | rejected: order 109 -> amount is not a number: 'abc'
+2026-12-08 12:57:11 | [INFO] | 4 accepted, 5 rejected (55.6%)
+2026-12-08 12:57:11 | [ERROR] | reject rate 55.6% is above the limit of 50.0% — no output files written
+2026-12-08 12:58:27 | [INFO] | Run started: read 9 rows from raw_orders_v2.csv
+2026-12-08 12:58:27 | [INFO] | accepted: order 101
+2026-12-08 12:58:27 | [INFO] | accepted: order 102
+2026-12-08 12:58:27 | [INFO] | accepted: order 103
+2026-12-08 12:58:27 | [INFO] | accepted: order 104
+2026-12-08 12:58:27 | [WARNING] | rejected: order 105 -> qty is missing
+2026-12-08 12:58:27 | [WARNING] | rejected: order 106 -> qty is not a whole number: 'two'
+2026-12-08 12:58:27 | [WARNING] | rejected: order 107 -> customer is missing
+2026-12-08 12:58:27 | [WARNING] | rejected: order 108 -> qty must be greater than 0, got -1
+2026-12-08 12:58:27 | [WARNING] | rejected: order 109 -> amount is not a number: 'abc'
+2026-12-08 12:58:27 | [INFO] | 4 accepted, 5 rejected (55.6%)
+2026-12-08 12:58:27 | [INFO] | Wrote clean_orders.csv and rejected_orders.csv
+2026-12-08 12:58:27 | [INFO] | Run finished
+2026-12-08 13:04:08 | [INFO] | Run started: read 9 rows from raw_orders_v2.csv
+2026-12-08 13:04:08 | [INFO] | accepted: order 101
+2026-12-08 13:04:08 | [INFO] | accepted: order 102
+2026-12-08 13:04:08 | [INFO] | accepted: order 103
+2026-12-08 13:04:08 | [INFO] | accepted: order 104
+2026-12-08 13:04:08 | [WARNING] | rejected: order 105 -> qty is missing
+2026-12-08 13:04:08 | [WARNING] | rejected: order 106 -> qty is not a whole number: 'two'
+2026-12-08 13:04:08 | [WARNING] | rejected: order 107 -> customer is missing
+2026-12-08 13:04:08 | [WARNING] | rejected: order 108 -> qty must be greater than 0, got -1
+2026-12-08 13:04:08 | [WARNING] | rejected: order 109 -> amount is not a number: 'abc'
+2026-12-08 13:04:08 | [INFO] | 4 accepted, 5 rejected (55.6%)
+2026-12-08 13:04:08 | [INFO] | Wrote clean_orders.csv and rejected_orders.csv
+2026-12-08 13:04:08 | [INFO] | Run finished
+2026-12-08 13:06:04 | [INFO] | Run started: read 9 rows from raw_orders_v2.csv
+2026-12-08 13:06:42 | [INFO] | Run started: read 9 rows from raw_orders_v2.csv
+2026-12-08 13:07:04 | [INFO] | Run started: read 9 rows from raw_orders_v2.csv
+2026-12-08 13:07:04 | [INFO] | accepted: order 101
+2026-12-08 13:07:04 | [INFO] | accepted: order 102
+2026-12-08 13:07:04 | [INFO] | accepted: order 103
+2026-12-08 13:07:04 | [INFO] | accepted: order 104
+2026-12-08 13:07:04 | [WARNING] | rejected: order 105 -> qty is missing
+2026-12-08 13:07:04 | [WARNING] | rejected: order 106 -> qty is not a whole number: 'two'
+2026-12-08 13:07:04 | [WARNING] | rejected: order 107 -> customer is missing
+2026-12-08 13:07:04 | [WARNING] | rejected: order 108 -> qty must be greater than 0, got -1
+2026-12-08 13:07:04 | [WARNING] | rejected: order 109 -> amount is not a number: 'abc'
+2026-12-08 13:07:04 | [INFO] | 4 accepted, 5 rejected (55.6%)
+2026-12-08 13:07:04 | [INFO] | Wrote clean_orders.csv and rejected_orders.csv
+2026-12-08 13:07:04 | [INFO] | Run finished
+2026-12-08 13:08:14 | [INFO] | Run started: read 9 rows from raw_orders_v2.csv
+2026-12-08 13:08:14 | [INFO] | accepted: order 101
+2026-12-08 13:08:14 | [INFO] | accepted: order 102
+2026-12-08 13:08:14 | [INFO] | accepted: order 103
+2026-12-08 13:08:14 | [INFO] | accepted: order 104
+2026-12-08 13:08:14 | [WARNING] | rejected: order 105 -> qty is missing
+2026-12-08 13:08:14 | [WARNING] | rejected: order 106 -> qty is not a whole number: 'two'
+2026-12-08 13:08:14 | [WARNING] | rejected: order 107 -> customer is missing
+2026-12-08 13:08:14 | [WARNING] | rejected: order 108 -> qty must be greater than 0, got -1
+2026-12-08 13:08:14 | [WARNING] | rejected: order 109 -> amount is not a number: 'abc'
+2026-12-08 13:08:14 | [INFO] | 4 accepted, 5 rejected (55.6%)
+2026-12-08 13:08:14 | [INFO] | Wrote clean_orders.csv and rejected_orders.csv
+2026-12-08 13:08:14 | [INFO] | Run finished
+2026-12-08 13:11:21 | [INFO] | Run started: read 9 rows from raw_orders_v2.csv
+2026-12-08 13:11:21 | [INFO] | accepted: order 101
+2026-12-08 13:11:21 | [INFO] | accepted: order 102
+2026-12-08 13:11:21 | [INFO] | accepted: order 103
+2026-12-08 13:11:21 | [INFO] | accepted: order 104
+2026-12-08 13:11:21 | [WARNING] | rejected: order 105 -> qty is missing
+2026-12-08 13:11:21 | [WARNING] | rejected: order 106 -> qty is not a whole number: 'two'
+2026-12-08 13:11:21 | [WARNING] | rejected: order 107 -> customer is missing
+2026-12-08 13:11:21 | [WARNING] | rejected: order 108 -> qty must be greater than 0, got -1
+2026-12-08 13:11:21 | [WARNING] | rejected: order 109 -> amount is not a number: 'abc'
+2026-12-08 13:11:21 | [INFO] | 4 accepted, 5 rejected (55.6%)
+2026-12-08 13:11:21 | [INFO] | Wrote clean_orders.csv and rejected_orders.csv
+2026-12-08 13:11:21 | [INFO] | Run finished
+2026-12-08 13:12:10 | [ERROR] | input file not found: d:\aws-de-journey\week01\data\raw_orders_v3.csv
+2026-12-08 13:12:51 | [INFO] | Run started: read 9 rows from raw_orders_v2.csv
+2026-12-08 13:12:51 | [INFO] | accepted: order 101
+2026-12-08 13:12:51 | [INFO] | accepted: order 102
+2026-12-08 13:12:51 | [INFO] | accepted: order 103
+2026-12-08 13:12:51 | [INFO] | accepted: order 104
+2026-12-08 13:12:51 | [WARNING] | rejected: order 105 -> qty is missing
+2026-12-08 13:12:51 | [WARNING] | rejected: order 106 -> qty is not a whole number: 'two'
+2026-12-08 13:12:51 | [WARNING] | rejected: order 107 -> customer is missing
+2026-12-08 13:12:51 | [WARNING] | rejected: order 108 -> qty must be greater than 0, got -1
+2026-12-08 13:12:51 | [WARNING] | rejected: order 109 -> amount is not a number: 'abc'
+2026-12-08 13:12:51 | [INFO] | 4 accepted, 5 rejected (55.6%)
+2026-12-08 13:12:51 | [ERROR] | reject rate 55.6% is above the limit of 50.0% - no output files written
+2026-12-08 14:08:07 | [INFO] | Run started: read 9 rows from raw_orders_v2.csv
+2026-12-08 14:08:17 | [INFO] | Run started: read 11 rows from raw_orders_2026.csv
+2026-12-08 14:08:17 | [INFO] | accepted: order 101
+2026-12-08 14:08:17 | [INFO] | accepted: order 102
+2026-12-08 14:08:17 | [INFO] | accepted: order 103
+2026-12-08 14:08:17 | [INFO] | accepted: order 104
+2026-12-08 14:08:17 | [WARNING] | rejected: order 105 -> qty is missing
+2026-12-08 14:08:17 | [WARNING] | rejected: order 106 -> qty is not a whole number: 'two'
+2026-12-08 14:08:17 | [WARNING] | rejected: order 107 -> customer is missing
+2026-12-08 14:08:17 | [WARNING] | rejected: order 108 -> qty must be greater than 0, got -1
+2026-12-08 14:08:17 | [WARNING] | rejected: order 109 -> amount is not a number: 'abc'
+2026-12-08 14:08:17 | [INFO] | accepted: order 110
+2026-12-08 14:08:17 | [WARNING] | rejected: order 111 -> order_date is not a valid date: '2026-13-01'
+2026-12-08 14:08:17 | [INFO] | 5 accepted, 6 rejected (54.5%)
+2026-12-08 14:08:17 | [ERROR] | reject rate 54.5% is above the limit of 50.0% - no output files written
+2026-12-08 14:13:04 | [INFO] | Run started: read 11 rows from raw_orders_2026.csv
+2026-12-08 14:13:04 | [INFO] | accepted: order 101
+2026-12-08 14:13:04 | [INFO] | accepted: order 102
+2026-12-08 14:13:04 | [INFO] | accepted: order 103
+2026-12-08 14:13:04 | [INFO] | accepted: order 104
+2026-12-08 14:13:04 | [WARNING] | rejected: order 105 -> qty is missing
+2026-12-08 14:13:04 | [WARNING] | rejected: order 106 -> qty is not a whole number: 'two'
+2026-12-08 14:13:04 | [WARNING] | rejected: order 107 -> customer is missing
+2026-12-08 14:13:04 | [WARNING] | rejected: order 108 -> qty must be greater than 0, got -1
+2026-12-08 14:13:04 | [WARNING] | rejected: order 109 -> amount is not a number: 'abc'
+2026-12-08 14:13:04 | [INFO] | accepted: order 110
+2026-12-08 14:13:04 | [WARNING] | rejected: order 111 -> order_date is not a valid date: '2026-13-01'
+2026-12-08 14:13:04 | [INFO] | 5 accepted, 6 rejected (54.5%)
+2026-12-08 14:13:04 | [ERROR] | reject rate 54.5% is above the limit of 50.0% - no output files written
+2026-12-08 14:13:04 | [INFO] | Run started: read 11 rows from raw_orders_2026.csv
+2026-12-08 14:13:04 | [INFO] | accepted: order 101
+2026-12-08 14:13:04 | [INFO] | accepted: order 102
+2026-12-08 14:13:04 | [INFO] | accepted: order 103
+2026-12-08 14:13:04 | [INFO] | accepted: order 104
+2026-12-08 14:13:04 | [WARNING] | rejected: order 105 -> qty is missing
+2026-12-08 14:13:04 | [WARNING] | rejected: order 106 -> qty is not a whole number: 'two'
+2026-12-08 14:13:04 | [WARNING] | rejected: order 107 -> customer is missing
+2026-12-08 14:13:04 | [WARNING] | rejected: order 108 -> qty must be greater than 0, got -1
+2026-12-08 14:13:04 | [WARNING] | rejected: order 109 -> amount is not a number: 'abc'
+2026-12-08 14:13:04 | [INFO] | accepted: order 110
+2026-12-08 14:13:04 | [WARNING] | rejected: order 111 -> order_date is not a valid date: '2026-13-01'
+2026-12-08 14:13:04 | [INFO] | 5 accepted, 6 rejected (54.5%)
+2026-12-08 14:13:04 | [INFO] | Wrote clean_orders.csv and rejected_orders.csv
+2026-12-08 14:13:04 | [INFO] | Wrote monthly_summary.json (3 months)
+2026-12-08 14:13:04 | [INFO] | Run finished
+2026-12-08 14:14:39 | [INFO] | Run started: read 11 rows from raw_orders_2026.csv
+2026-12-08 14:14:39 | [INFO] | accepted: order 101
+2026-12-08 14:14:39 | [INFO] | accepted: order 102
+2026-12-08 14:14:39 | [INFO] | accepted: order 103
+2026-12-08 14:14:39 | [INFO] | accepted: order 104
+2026-12-08 14:14:39 | [WARNING] | rejected: order 105 -> qty is missing
+2026-12-08 14:14:39 | [WARNING] | rejected: order 106 -> qty is not a whole number: 'two'
+2026-12-08 14:14:39 | [WARNING] | rejected: order 107 -> customer is missing
+2026-12-08 14:14:39 | [WARNING] | rejected: order 108 -> qty must be greater than 0, got -1
+2026-12-08 14:14:39 | [WARNING] | rejected: order 109 -> amount is not a number: 'abc'
+2026-12-08 14:14:39 | [INFO] | accepted: order 110
+2026-12-08 14:14:39 | [WARNING] | rejected: order 111 -> order_date is not a valid date: '2026-13-01'
+2026-12-08 14:14:39 | [INFO] | 5 accepted, 6 rejected (54.5%)
+2026-12-08 14:14:39 | [ERROR] | reject rate 54.5% is above the limit of 50.0% - no output files written
+2026-12-08 14:19:16 | [INFO] | Run started: read 11 rows from raw_orders_2026.csv
+2026-12-08 14:19:16 | [INFO] | accepted: order 101
+2026-12-08 14:19:16 | [INFO] | accepted: order 102
+2026-12-08 14:19:16 | [INFO] | accepted: order 103
+2026-12-08 14:19:16 | [INFO] | accepted: order 104
+2026-12-08 14:19:16 | [WARNING] | rejected: order 105 -> qty is missing
+2026-12-08 14:19:16 | [WARNING] | rejected: order 106 -> qty is not a whole number: 'two'
+2026-12-08 14:19:16 | [WARNING] | rejected: order 107 -> customer is missing
+2026-12-08 14:19:16 | [WARNING] | rejected: order 108 -> qty must be greater than 0, got -1
+2026-12-08 14:19:16 | [WARNING] | rejected: order 109 -> amount is not a number: 'abc'
+2026-12-08 14:19:16 | [INFO] | accepted: order 110
+2026-12-08 14:19:16 | [WARNING] | rejected: order 111 -> order_date is not a valid date: '2026-13-01'
+2026-12-08 14:19:16 | [INFO] | 5 accepted, 6 rejected (54.5%)
+2026-12-08 14:19:16 | [INFO] | Wrote clean_orders.csv and rejected_orders.csv
+2026-12-08 14:19:16 | [INFO] | Wrote monthly_summary.json (3 months)
+2026-12-08 14:19:16 | [INFO] | Run finished
+2026-12-08 14:25:03 | [INFO] | Run started: reading raw_orders_2026.csv
+2026-12-08 14:25:03 | [INFO] | Read 11 rows from raw_orders_2026.csv
+2026-12-08 14:25:03 | [INFO] | accepted: order 101
+2026-12-08 14:25:03 | [INFO] | accepted: order 102
+2026-12-08 14:25:03 | [INFO] | accepted: order 103
+2026-12-08 14:25:03 | [INFO] | accepted: order 104
+2026-12-08 14:25:03 | [WARNING] | rejected: order 105 -> qty is missing
+2026-12-08 14:25:03 | [WARNING] | rejected: order 106 -> qty is not a whole number: 'two'
+2026-12-08 14:25:03 | [WARNING] | rejected: order 107 -> customer is missing
+2026-12-08 14:25:03 | [WARNING] | rejected: order 108 -> qty must be greater than 0, got -1
+2026-12-08 14:25:03 | [WARNING] | rejected: order 109 -> amount is not a number: 'abc'
+2026-12-08 14:25:03 | [INFO] | accepted: order 110
+2026-12-08 14:25:03 | [WARNING] | rejected: order 111 -> order_date is not a valid date: '2026-13-01'
+2026-12-08 14:25:03 | [INFO] | 5 accepted, 6 rejected (54.5%)
+2026-12-08 14:25:03 | [INFO] | Wrote clean_orders.csv and rejected_orders.csv
+2026-12-08 14:25:03 | [INFO] | Wrote monthly_summary.json (3 months)
+2026-12-08 14:25:03 | [INFO] | Run finished
+2026-12-08 14:25:03 | [INFO] | Run started: reading raw_orders_v3.csv
+2026-12-08 14:25:03 | [ERROR] | input file not found: data\raw_orders_v3.csv
+2026-12-08 14:25:49 | [INFO] | Run started: reading raw_orders_2026.csv
+2026-12-08 14:25:49 | [INFO] | Read 11 rows from raw_orders_2026.csv
+2026-12-08 14:25:49 | [INFO] | accepted: order 101
+2026-12-08 14:25:49 | [INFO] | accepted: order 102
+2026-12-08 14:25:49 | [INFO] | accepted: order 103
+2026-12-08 14:25:49 | [INFO] | accepted: order 104
+2026-12-08 14:25:49 | [WARNING] | rejected: order 105 -> qty is missing
+2026-12-08 14:25:49 | [WARNING] | rejected: order 106 -> qty is not a whole number: 'two'
+2026-12-08 14:25:49 | [WARNING] | rejected: order 107 -> customer is missing
+2026-12-08 14:25:49 | [WARNING] | rejected: order 108 -> qty must be greater than 0, got -1
+2026-12-08 14:25:49 | [WARNING] | rejected: order 109 -> amount is not a number: 'abc'
+2026-12-08 14:25:49 | [INFO] | accepted: order 110
+2026-12-08 14:25:49 | [WARNING] | rejected: order 111 -> order_date is not a valid date: '2026-13-01'
+2026-12-08 14:25:49 | [INFO] | 5 accepted, 6 rejected (54.5%)
+2026-12-08 14:25:49 | [INFO] | Wrote clean_orders.csv and rejected_orders.csv
+2026-12-08 14:25:49 | [INFO] | Wrote monthly_summary.json (3 months)
+2026-12-08 14:25:49 | [INFO] | Run finished

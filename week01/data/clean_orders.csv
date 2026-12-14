@@ -1,0 +1,6 @@
+order_id,order_date,customer,product,qty,amount
+101,2026-10-05,Ali Glass House,Silicone,3,1440.0
+102,2026-10-18,City Builders,Glass Sheet,1,4500.5
+103,2026-11-02,Ali Glass House,Mirror,2,1800.0
+104,2026-11-20,Noor Traders,Sealant Gun,4,4800.0
+110,2026-12-07,Star Aluminium,Silicone,5,2400.0

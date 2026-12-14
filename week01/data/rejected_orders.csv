@@ -1,0 +1,7 @@
+order_id,order_date,customer,product,qty,amount,reason
+105,2026-11-25,City Builders,Window Lock,,"1,000",qty is missing
+106,2026-12-01,star aluminium,Mirror,two,"2,000",qty is not a whole number: 'two'
+107,2026-12-03,,Glass Sheet,2,"3,000",customer is missing
+108,2026-12-05,noor traders,Silicone,-1,480,"qty must be greater than 0, got -1"
+109,2026-12-06,city builders,Sealant Gun,2,abc,amount is not a number: 'abc'
+111,2026-13-01,noor traders,Mirror,1,900,order_date is not a valid date: '2026-13-01'

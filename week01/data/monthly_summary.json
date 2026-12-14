@@ -1,0 +1,20 @@
+{
+  "run_date": "2026-12-08",
+  "source_file": "raw_orders_2026.csv",
+  "orders_clean": 5,
+  "orders_rejected": 6,
+  "months": {
+    "2026-10": {
+      "orders": 2,
+      "total": 5940.5
+    },
+    "2026-11": {
+      "orders": 2,
+      "total": 6600.0
+    },
+    "2026-12": {
+      "orders": 1,
+      "total": 2400.0
+    }
+  }
+}

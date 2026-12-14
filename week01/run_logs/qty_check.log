@@ -1,0 +1,10 @@
+2026-12-08 11:28:40 | [INFO] | Run started
+2026-12-08 11:28:40 | [INFO] | accepted: '3' -> 3
+2026-12-08 11:28:40 | [INFO] | accepted: ' 7 ' -> 7
+2026-12-08 11:28:40 | [INFO] | rejected: 'two' -> qty is not a whole number: 'two'
+2026-12-08 11:28:40 | [INFO] | rejected: '' -> qty is missing
+2026-12-08 11:28:40 | [INFO] | rejected: '4.5' -> qty is not a whole number: '4.5'
+2026-12-08 11:28:40 | [INFO] | rejected: '-2' -> qty must be greater than 0, got -2
+2026-12-08 11:28:40 | [INFO] | rejected: '0' -> qty must be greater than 0, got 0
+2026-12-08 11:28:40 | [INFO] | 2 accepted, 5 rejected
+2026-12-08 11:28:40 | [INFO] | Run finished

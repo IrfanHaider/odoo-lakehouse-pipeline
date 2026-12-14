@@ -1,0 +1,30 @@
+[
+  {
+    "order_id": "101",
+    "customer": "Ali Glass House",
+    "product": "Silicone",
+    "qty": 3,
+    "amount": 1440.0
+  },
+  {
+    "order_id": "102",
+    "customer": "City Builders",
+    "product": "Glass Sheet",
+    "qty": 1,
+    "amount": 4500.5
+  },
+  {
+    "order_id": "103",
+    "customer": "Ali Glass House",
+    "product": "Mirror",
+    "qty": 2,
+    "amount": 1800.0
+  },
+  {
+    "order_id": "104",
+    "customer": "Noor Traders",
+    "product": "Sealant Gun",
+    "qty": 4,
+    "amount": 4800.0
+  }
+]

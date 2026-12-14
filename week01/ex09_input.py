@@ -1,0 +1,5 @@
+customer = input("Enter customer name: ")
+qty = int(input("Enter Quantity: "))
+price = int(450)
+total_amt = int(price) * int(qty)
+print (f"{customer} ordered {qty} units. Total: PKR {total_amt:,}")
