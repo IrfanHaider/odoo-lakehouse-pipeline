@@ -1,0 +1,28 @@
+services:
+  postgres:
+    image: postgres:16
+    env_file: compose.env
+    ports:
+      - "5441:5432"
+    volumes:
+      - odoo_pgdata:/var/lib/postgresql/data
+      - ./week02/data/odoo_seed.sql:/docker-entrypoint-initdb.d/01_seed.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d de_practice"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  extract:
+    build: .
+    env_file: compose.env
+    volumes:
+      - ./week02/lake_compose:/app/lake
+      - ./week02/state_compose:/app/state
+      - ./week02/run_logs:/app/run_logs
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+volumes:
+  odoo_pgdata:
