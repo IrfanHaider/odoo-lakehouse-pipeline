@@ -1,3 +1,12 @@
 .env
 .venv/
 __pychache__/
+
+
+**/lake/
+**/state/
+**/run_logs/
+**/data/*_updated.*
+**/data/sales_by_month/
+**/data/posts.parquet
+
